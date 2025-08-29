@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual env / IDE
+.venv/
+env/
+venv/
+.vscode/
+.idea/
+
+# Dados/experimentos/caches
+datasets/
+runs/
+*.cache
+*.zip
+*.tar
+*.gz
+
+# Pesos/modelos
+*.pt
+*.onnx
+*.engine
+*.tflite
+*.trt
+*.mlmodel
+*.safetensors
+
+# Mídias grandes (exemplos)
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.mov
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Outras
+*.ipynb_checkpoints
