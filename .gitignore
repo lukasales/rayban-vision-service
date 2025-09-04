@@ -2,6 +2,7 @@
 __pycache__/
 *.py[cod]
 *.log
+*.pyc
 
 # Virtual env / IDE
 .venv/
